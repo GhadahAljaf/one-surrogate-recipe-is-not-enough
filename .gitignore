@@ -1,0 +1,11 @@
+__pycache__/
+*.pth
+*.pt
+
+# local data, models and results
+data/
+checkpoints/
+adversarial/
+results/
+released_code/
+attack_code/

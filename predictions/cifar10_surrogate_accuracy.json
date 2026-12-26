@@ -1,0 +1,20 @@
+{
+ "efficientnet_b0_cifar10_adamw_s1": 87.26,
+ "efficientnet_b0_cifar10_sgd_s1": 82.92,
+ "efficientnet_b0_cinic10_adamw_s1": 81.02,
+ "efficientnet_b0_cinic10_adamw_s2": 81.9,
+ "efficientnet_b0_cinic10_sgd_s1": 80.69,
+ "efficientnet_b0_cinic10_sgd_s2": 75.32,
+ "regnet_y_400mf_cifar10_adamw_s1": 91.69,
+ "regnet_y_400mf_cifar10_sgd_s1": 90.07,
+ "regnet_y_400mf_cinic10_adamw_s1": 87.07,
+ "regnet_y_400mf_cinic10_adamw_s2": 86.91,
+ "regnet_y_400mf_cinic10_sgd_s1": 78.44,
+ "regnet_y_400mf_cinic10_sgd_s2": 70.63,
+ "resnet34_cifar10_adamw_s1": 91.21,
+ "resnet34_cifar10_sgd_s1": 89.77,
+ "resnet34_cinic10_adamw_s1": 85.95,
+ "resnet34_cinic10_adamw_s2": 86.15,
+ "resnet34_cinic10_sgd_s1": 83.92,
+ "resnet34_cinic10_sgd_s2": 79.64
+}

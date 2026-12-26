@@ -1,0 +1,14 @@
+{
+ "trio_sgd_s1|PGD": 43.671875,
+ "trio_sgd_s1|MI-FGSM": 26.09375,
+ "trio_sgd_s1|CWA": 20.859375,
+ "trio_sgd_overlap100_s1|PGD": 34.609375,
+ "trio_sgd_overlap100_s1|MI-FGSM": 19.53125,
+ "trio_sgd_overlap100_s1|CWA": 12.96875,
+ "pair_sgd_s1|PGD": 38.984375,
+ "pair_sgd_s1|MI-FGSM": 21.015625,
+ "pair_sgd_s1|CWA": 20.3125,
+ "pair_sgd_overlap100_s1|PGD": 32.109375,
+ "pair_sgd_overlap100_s1|MI-FGSM": 15.9375,
+ "pair_sgd_overlap100_s1|CWA": 14.140625
+}

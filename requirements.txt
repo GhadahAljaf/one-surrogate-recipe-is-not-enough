@@ -1,0 +1,10 @@
+# analysis/
+numpy
+matplotlib          # only for Figure 2
+
+# imagenet_food/ (our runs used PyTorch 2.10 to 2.14)
+torch>=2.3
+torchvision>=0.18
+Pillow
+
+# cifar10/ needs the environment of the released code, see cifar10/README.md
